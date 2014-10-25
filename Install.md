@@ -1,5 +1,7 @@
 KochMorse is a [Qt5](http://qt-project.org/) application using [portaudio](http://www.portaudio.com/) as its audio backend. Hence it is pretty platform independent. So far, I provide only pre-build binary packages for some of the most popular linux distributions. 
 
+Binaries for MacOS X and Windows will certainly follow soon. However, you can easily build and install KochMorse from its source code too.
+
 
 # Linux
 
