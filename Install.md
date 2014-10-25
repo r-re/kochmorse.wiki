@@ -7,7 +7,7 @@ Binaries for MacOS X and Windows will certainly follow soon. However, you can ea
 
 I provide some pre-build binary packages though the [openSuSE build service](https://build.opensuse.org/). That service allows to build and distribute binary packages via native package repositories. By adding one of these repositories to your list of software sources, you gain two advantages. First of all, the necessary dependencies of KochMorse are installed automatically and secondly, you will get updates of KochMorse automatically.
 
-Below, I describe how the repositories are added for openSuSE, Fedora and Ubuntu and KochMorse is installed.
+Below, I describe how the repositories are added for openSuSE, Fedora and Ubuntu and KochMorse is installed. Alternatively, you may follow the [instructions](http://software.opensuse.org/download.html?project=home%3Ahannesmatuschek%3AKochMorse&package=kochmorse) provided by the openSuSE build service.
 
 ## Ubuntu
 
