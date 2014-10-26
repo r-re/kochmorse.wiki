@@ -1,7 +1,4 @@
-KochMorse is a [Qt5](http://qt-project.org/) application using [portaudio](http://www.portaudio.com/) as its audio backend. Hence it is pretty platform independent. So far, I provide only pre-build binary packages for some of the most popular linux distributions. 
-
-Binaries for MacOS X and Windows will certainly follow soon. However, you can easily build and install KochMorse from its source code too.
-
+KochMorse is a [Qt5](http://qt-project.org/) application using [portaudio](http://www.portaudio.com/) as its audio backend. Hence it is pretty platform independent. It runs under Linux, MacOS X and Windows. Below you will find detailed instructions how to install Koch Morse under the respective OS.
 
 # Linux
 
@@ -64,3 +61,11 @@ and under openSuSE 13.2, execute
 Then, install KochMorse by executing
 
     zypper install kochmorse
+
+# MacOS X
+
+Download the DMG file from latest [release](https://github.com/hmatuschek/kochmorse/releases). It contains the `KochMorse.app`. Simply drag it into your *Applications* folder.
+
+# Windows
+
+Download the *kochmorse-x.x.x-setup.exe* file from latest [release](https://github.com/hmatuschek/kochmorse/releases). Execute it to install KochMorse.
