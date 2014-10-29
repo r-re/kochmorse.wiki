@@ -10,15 +10,15 @@ Below, I describe how the repositories are added for openSuSE, Fedora and Ubuntu
 
 Under Ubuntu 14.04, add the following line to the file `/etc/apt/sources.lst`
 
-    deb http://download.opensuse.org/repositories/home:/hannesmatuschek:/kochmorse/xUbuntu_14.04/ ./
+    deb http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.04/ ./
 
 and under Ubuntu 14.10, the line 
 
-    deb http://download.opensuse.org/repositories/home:/hannesmatuschek:/kochmorse/xUbuntu_14.10/     ./
+    deb http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.10/     ./
 
-Then, you need to import the [keyfile](http://download.opensuse.org/repositories/home:/hannesmatuschek:/kochmorse/xUbuntu_14.04/Release.key) to your keyring, by executing
+Then, you need to import the [keyfile](http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.04/Release.key) to your keyring, by executing
 
-    wget -q -O - "http://download.opensuse.org/repositories/home:/hannesmatuschek:/kochmorse/xUbuntu_14.04/Release.key" | sudo apt-key add - 
+    wget -q -O - "http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.04/Release.key" | sudo apt-key add - 
 
 Finally, update the package database by calling
 
@@ -49,13 +49,13 @@ to add the repository. Finally, install KochMorse by calling
 Under openSuSE 13.1, execute the following line on a command line
 
     zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/kochmorse/openSUSE_13.1/ \
+      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_13.1/ \
       kochmorse
 
 and under openSuSE 13.2, execute 
 
     zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/kochmorse/openSUSE_13.2/ \
+      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_13.2/ \
       kochmorse
 
 Then, install KochMorse by executing
