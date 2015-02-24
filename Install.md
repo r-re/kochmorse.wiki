@@ -2,23 +2,15 @@ KochMorse is a [Qt5](http://qt-project.org/) application using [portaudio](http:
 
 # Linux
 
-I provide some pre-build binary packages though the [openSuSE build service](https://build.opensuse.org/). That service allows to build and distribute binary packages via native package repositories. By adding one of these repositories to your list of software sources, you gain two advantages. First of all, the necessary dependencies of KochMorse are installed automatically and secondly, you will get updates of KochMorse automatically.
+I provide some pre-build binary packages though the [openSuSE build service](https://build.opensuse.org/) and [launchpad](https://launchpad.net/~hmatuschek). These services allow to build and distribute binary packages via native package repositories. By adding one of these repositories to your list of software sources, you gain two advantages. First of all, the necessary dependencies of KochMorse are installed automatically and secondly, you will get updates of KochMorse automatically.
 
 Below, I describe how the repositories are added for openSuSE, Fedora and Ubuntu and KochMorse is installed. Alternatively, you may follow the [instructions](http://software.opensuse.org/download.html?project=home%3Ahannesmatuschek%3AKochMorse&package=kochmorse) provided by the openSuSE build service.
 
 ## Ubuntu
 
-Under Ubuntu 14.04, add the following line to the file `/etc/apt/sources.lst`
+Under Ubuntu execute the following to add my PPA to your list of software sources
 
-    deb http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.04/ ./
-
-and under Ubuntu 14.10, the line 
-
-    deb http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.10/     ./
-
-Then, you need to import the [keyfile](http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.04/Release.key) to your keyring, by executing
-
-    wget -q -O - "http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/xUbuntu_14.04/Release.key" | sudo apt-key add - 
+    sudo apt-add-repository ppa:hmatuschek/ppa
 
 Finally, update the package database by calling
 
