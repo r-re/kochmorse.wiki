@@ -54,6 +54,41 @@ Then, install KochMorse by executing
 
     zypper install kochmorse
 
+
+## Building Kochmorse from sources
+
+The following procedure describes how to build Kochmorse from its sources under Ubuntu. Some of the package names will be different on other Linux distributions. First, get the sources of the latest [release](https://github.com/hmatuschek/kochmorse/releases), named "Source code (tar.gz)". 
+
+Kochmorse depends on the Qt5 library for the graphical user interface, portaudio for the sound output and cmake for the build process. You will need to install these libraries and tools including their development packages. Under Ubunut, this can be done my calling
+
+    sudo apt-get install build-essential cmake qtbase5-dev portaudio19-dev 
+
+Now, you are ready to build Kochmorse. First unpack the downloaded archive with
+
+    tar -xf kochmorse-X.X.X.tar.gz
+
+where X.X.X should be replaced with the version number of the downloaded archive. This will unpack the archive content into a directory with the same name, i.e. "kochmorse-X.X.X". Change into that directory and create a "build" directory with
+
+    cd kochmorse-X.X.X
+    mkdir build
+    cd build
+
+Now configure the build with cmake by calling 
+
+    cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=RELEASE ..
+
+If this step fails, please check if all required packages are installed. If this step succeeds, you are ready to finally build and install Kochmorse with make by calling 
+
+    make
+    sudo make install
+
+Now, Kochmorse should be installed and can be started from the command line by calling
+
+    kochmorse
+
+or from the list of programs in your desktop environment.
+
+
 # MacOS X
 
 Download the DMG file from latest [release](https://github.com/hmatuschek/kochmorse/releases). It contains the `KochMorse.app`. Simply drag it into your *Applications* folder.
