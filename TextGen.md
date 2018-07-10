@@ -15,8 +15,9 @@ The text generator uses XML to define the rules. All rules (and other definition
 </rules>
 ```
 
+The `<rules>` tag may contain [`<rule>`](#define-rules), [`<load>`](#load-rules), [`<if>`](#conditional-rule), [`<var>`](#variable-definition), [`<opt>`](#optional-text), [`<one-of>`](#list-of-texts), [`<rep>`](#text-repetition), [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), [`<bt>`](#prosigns), [`<bk>`](#prosigns), [`<ar>`](#prosigns), [`<sk>`](#prosigns), [`<t>`](#basic-text), [`<p>`](#pause), [`<stop>`](#stop), [`<ref>`](#variable-reference), [`<apply>`](#applying-rules),   
 
-## Loading rules
+## Load rules
 
 As text generation rules are getting quite complex quickly, it is possible to store rules into a separate file and load them using the `<load>` tag. The load tag can only be used directly within a `<rules>` tag. The `<load>` tag takes a `file` argument specifying a relative or absolute path to a file to load.
 
@@ -31,7 +32,7 @@ As text generation rules are getting quite complex quickly, it is possible to st
 This example loads all rules defined in the `dxcc.xml` file within the same directory.
 
 
-## Basic text element
+## Basic text
 
 The simplest element is the basic text element `<t>` it just contains some text to send. That is, the rules
 ```xml
@@ -51,4 +52,4 @@ will just generate the text `ABC` and nothing else. It is also possible to apply
 ```
 will generate `ABC` with an optional `D` appended with 50% chance.
 
-The `<t>` element may contain tags `<any-letter>`, `<any-number>`, `<apply>`, `<ar>`, `<bk>`, `<bt>`, `<if>` , `<one-of>`, `<opt>`, `<p>`, `<ref>`, `<sk>`, `<stop>`.
+The `<t>` element may contain tags [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), `<apply>`, `<ar>`, `<bk>`, `<bt>`, `<if>` , `<one-of>`, `<opt>`, `<p>`, `<ref>`, `<sk>`, `<stop>`.
