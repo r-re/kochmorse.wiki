@@ -13,7 +13,7 @@ Below, you will find a list of features of the current KochMorse release. The hi
  * *A simplified GUI* - All settings are now accessible via the Preferences dialog.
  * A morse tutor using the Koch method (of cause).
  * *A random morse tutor* - Allows to select a set of characters and prosigns for practicing.
- * *A QSO tutor* - Selects a random QSO from a set of over 900 for practicing.
+ * *A QSO tutor* - Generates a random QSO from a set of rules.
  * Different speed of characters and pauses. This allows to practice the reading in full speed, while having enough time to write the character.  
  * *Different tones for dashes and dots.*
  * *Noise audio effect* - Increases the difficulty to read the morse code for practicing.
