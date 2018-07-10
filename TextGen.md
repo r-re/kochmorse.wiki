@@ -15,7 +15,8 @@ The text generator uses XML to define the rules. All rules (and other definition
 </rules>
 ```
 
-The `<rules>` tag may contain [`<rule>`](#define-rules), [`<load>`](#load-rules), [`<if>`](#conditional-rule), [`<var>`](#variable-definition), [`<opt>`](#optional-text), [`<one-of>`](#list-of-texts), [`<rep>`](#text-repetition), [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), [`<bt>`](#prosigns), [`<bk>`](#prosigns), [`<ar>`](#prosigns), [`<sk>`](#prosigns), [`<t>`](#basic-text), [`<p>`](#pause), [`<stop>`](#stop), [`<ref>`](#variable-reference), [`<apply>`](#applying-rules),   
+The `<rules>` tag may contain [`<rule>`](#rule-definition), [`<load>`](#load-rules), [`<if>`](#conditional-rule), [`<var>`](#variable-definition), [`<opt>`](#optional-text), [`<one-of>`](#list-of-texts), [`<rep>`](#text-repetition), [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), [`<bt>`](#prosigns), [`<bk>`](#prosigns), [`<ar>`](#prosigns), [`<sk>`](#prosigns), [`<t>`](#basic-text), [`<p>`](#pause), [`<stop>`](#stop), [`<ref>`](#variable-definition), [`<apply>`](#rule-definition).   
+
 
 ## Load rules
 
@@ -34,7 +35,12 @@ This example loads all rules defined in the `dxcc.xml` file within the same dire
 
 ## Basic text
 
-The simplest element is the basic text element `<t>` it just contains some text to send. That is, the rules
+The simplest element is the basic text element `<t>` it just contains some text to send. 
+
+The `<t>` element may contain tags [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), [`<apply>`](#rule-definition), [`<bt>`](#prosigns), [`<bk>`](#prosigns), [`<ar>`](#prosigns), [`<sk>`](#prosigns), [`<if>`](#conditional-rule), [`<one-of>`](#list-of-texts), [`<opt>`](#optional-text), [`<p>`](#pause), [`<stop>`](#stop), [`<ref>`](#variable-definition).
+
+### Example
+The rules
 ```xml
 <?xml version="1.0" ?>
 
@@ -52,4 +58,142 @@ will just generate the text `ABC` and nothing else. It is also possible to apply
 ```
 will generate `ABC` with an optional `D` appended with 50% chance.
 
-The `<t>` element may contain tags [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), `<apply>`, `<ar>`, `<bk>`, `<bt>`, `<if>` , `<one-of>`, `<opt>`, `<p>`, `<ref>`, `<sk>`, `<stop>`.
+
+## Random letters
+
+The `<any-letter>` tag allows to generate a single random letter a-z. If you want to randomly select  a letter from a list of letters, consider using the [`<one-of>`](#list-of-texts) tag.
+
+### Example
+The rules
+```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <rep min="5" max="5"><any-letter/></rep>
+</rules>
+```
+will generate a "word" of 5 random letters.
+
+
+## Random numbers
+
+The `<any-number>` tag allows to generate a single random number 0-9. If you want to randomly select a number from a list of numbers, consider using the [`<one-of>`](#list-of-texts) tag.
+
+### Example
+The rules
+```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <rep min="1" max="5"><any-number/></rep>
+</rules>
+```
+will generate a 1-5 digit  random number.
+
+
+## Prosigns
+
+The `<bt/>`, `<br/>`, `<ar/>` and `<sk/>` tags can be used to generate the associated prosigns.
+
+
+## Pause
+
+The `<pause/>` tag inserts a 5-dit pause (equivalent to a single-space text`<t> </t>`). The `<stop/>` tag is similar but also causes a line-break in the output.
+
+
+## Optional text
+
+The `<opt>` tag is like the (`<t>`)[#basic-text] tag except it will only produce its content with some chosen probability. The probability can be specified using the optional `p` argument. By default this probability is 50% (i.e., ``p="0.5").
+
+### Example
+The rules
+ ```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <t>cq cq cq de dm3mat <opt>pse </opt> k</t>
+</rules>
+```
+will generate either "cq cq cq de dm3mat k" or "cq cq cq de dm3mat pse k" each with 50% probability.
+
+
+## Rule repetition
+
+Sometimes it is necessary to apply rules several times to generate the desired output. The `<rep>` tag allows to do that. The `<rep>` tag requires the `min` attribute specifying the minimum repetitions. The optional `max` attribute specifies the maximum number of repetitions. If the `max` attribute is omitted, the rules are repeated `min` times. 
+
+### Example
+The rules
+ ```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <rep min="1" max="3"><any-number/></rep>
+</rules>
+```
+will generate a number with 1-3 digits. To repeat a specific text a (`<t>`)[#basic-text] must be used. The rules
+ ```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <rep min="3"><t>cq </t></rep>
+</rules>
+```
+will generate "cq cq cq ".
+
+
+## List of texts
+
+The `<one-of>` tag allows to randomly apply only one rule of a list of rules to generate text. This allows to implement several alternatives to generate a text or to simply select a "word" from a list of words. The `<one-of>` tag may contain several '<i>' or ('<t>')[#basic-text] tags. Each of these tags may take an optional `w` argument specifying the relative weight (probability) of selecting the particular item. The difference between a `<t>` and `<i>` item, is that any text within the `<i>` item is ignored (including white spaces). That is, '<i>' is just a list of rules to be applied while '<t>' is a text with some optional in-line rules.
+
+### Example
+The rules
+```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <one-of>
+  <i w="10"><any-number/> <any-number> <any-number/></i>
+  <t w="20"><any-number/> <any-number> <any-number/></t>
+ </one-of>
+</rules>
+```
+will send three numbers between 0 and 9. The first rule has a relative weight of 10 while the second rule has a weight of 20. The first rule will therefore be applied 33% and the second rule 66% probability. Although both rules look identical, the first rule may generate 3 digit numbers of the form "000" while the second rule generates "0 0 0". As mentioned above, the `<i>` tag is only a list of rules and ignores any text. It therefore will ignore the whitespaces between the rules. In constrast to that, the `<t>` tag preserves all text including the whitespaces.
+
+
+## Variable definition
+
+From time to time, it is convenient to store some generated text into a variable and reference it later. This can be done with the `<var>` tag. The required `id` attribute specifies the variable name. Variables and rules do not share a name space. That is, it is possible to define a rule and a variable with the same name. The content of a variable can be referenced using the `<ref>` tag, where the variable name is then specified using the `var` attribute.
+
+### Example
+The rules
+```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <var id="call">dl<any-number/><any-letter/><any-letter/><opt><any-letter/></opt></var>
+ 
+ <ref var="call"/>
+</rules>
+````
+will generate a German callsign and store it in variable `call` and reference it later.
+
+
+## Conditional rule
+
+It is also possible to apply certain rules only if a variable is defined or has a specific value. This can be done using the `<if>` tag. It takes the `var` attribute specifying the variable. And an optional `matches` attribute. If the `matches` attribute is missing, the enclosed rules are only applied if the specified variable is defined (irrespective of its content). If the `matches` attribute is set, the enclosed rules are only applied if the variable content matches the specified value exactly.
+
+ ### Example
+ The rules
+ ```xml
+<?xml version="1.0" ?>
+
+<rules>
+ <var id="name">hannes</var>
+ 
+ <if var="name"><t>fb dr <ref var="name"/></t></if>
+</rules>
+```
+generates the text "fb dr hannes" if the variable `name` is defined.
+
+
+## Rule definition
