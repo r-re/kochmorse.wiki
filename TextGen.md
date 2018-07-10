@@ -103,7 +103,7 @@ The `<pause/>` tag inserts a 5-dit pause (equivalent to a single-space text`<t> 
 
 ## Optional text
 
-The `<opt>` tag is like the (`<t>`)[#basic-text] tag except it will only produce its content with some chosen probability. The probability can be specified using the optional `p` argument. By default this probability is 50% (i.e., ``p="0.5").
+The `<opt>` tag is like the [`<t>`](#basic-text) tag except it will only produce its content with some chosen probability. The probability can be specified using the optional `p` argument. By default this probability is 50% (i.e., ``p="0.5").
 
 ### Example
 The rules
@@ -143,7 +143,7 @@ will generate "cq cq cq ".
 
 ## List of texts
 
-The `<one-of>` tag allows to randomly apply only one rule of a list of rules to generate text. This allows to implement several alternatives to generate a text or to simply select a "word" from a list of words. The `<one-of>` tag may contain several '<i>' or ('<t>')[#basic-text] tags. Each of these tags may take an optional `w` argument specifying the relative weight (probability) of selecting the particular item. The difference between a `<t>` and `<i>` item, is that any text within the `<i>` item is ignored (including white spaces). That is, '<i>' is just a list of rules to be applied while '<t>' is a text with some optional in-line rules.
+The `<one-of>` tag allows to randomly apply only one rule of a list of rules to generate text. This allows to implement several alternatives to generate a text or to simply select a "word" from a list of words. The `<one-of>` tag may contain several '<i>' or ['<t>'](#basic-text) tags. Each of these tags may take an optional `w` argument specifying the relative weight (probability) of selecting the particular item. The difference between a `<t>` and `<i>` item, is that any text within the `<i>` item is ignored (including white spaces). That is, '<i>' is just a list of rules to be applied while '<t>' is a text with some optional in-line rules.
 
 ### Example
 The rules
@@ -197,3 +197,20 @@ generates the text "fb dr hannes" if the variable `name` is defined.
 
 
 ## Rule definition
+
+Although it is possible to implement any text generation with the build-in rules listed above, it is frequently much more convenient to define own specialized rules and apply them when needed. This can be done with the `<rule>` and `<apply>` tags. The `<rule>` tag defines a new rule and the `<apply>` tag applies these rules. The `<rule>` tag takes a single attribute `id` specifying the name of the rule. The body of the rule just contains a list of other rules to apply. The `<apply>` tag just takes a single attribute `rule` specifying the name of the rule to apply.
+
+### Example 
+The rules
+```xml
+<?xml version="1.0" ?>
+
+<rules>
+  <rule id="cq">
+   <rep min="3"><t>cq </t></rep>
+  <rule>
+  
+  <apply rule="cq"/>
+</rule>
+```
+Will first define the rule `cq` which is then applied later to generate the text "cq cq cq ".
