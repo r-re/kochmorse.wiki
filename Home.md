@@ -14,6 +14,8 @@ Below, you will find a list of features of the current KochMorse release. The hi
  * A morse tutor using the Koch method (of cause).
  * *A random morse tutor* - Allows to select a set of characters and prosigns for practicing.
  * *A QSO tutor* - Generates a random QSO from a set of rules.
+ * *A transmit tutor* that reads your code from the sound card.
+ * *A text generation tutor* that is able to generate arbitrary texts from a set of rules defined in a XML file (see [TextGen] for details). This tutor can also read plain-text files and send them. 
  * Different speed of characters and pauses. This allows to practice the reading in full speed, while having enough time to write the character.  
  * *Different tones for dashes and dots.*
  * *Noise audio effect* - Increases the difficulty to read the morse code for practicing.

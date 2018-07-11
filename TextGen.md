@@ -1,6 +1,6 @@
 # Rule based text generation
 
-Although KochMorse is primarily a program to learn the Morse code using the Koch method, it also features several "tutors" to practice the learned code. At the beginning, KochMorse simply contained a list of several hundred *QSOs* that where sampled randomly. This provided some basic means to practice reading *real* QSOs. This method, however, had a serious shortcoming. These QSOs always had the same form and lacked common CW abbreviations used on air. To overcome these issues I decided to implement a relatively powerful rule-based text generation, that allowed me to randomly generate "QSOs". Being a powerful tool to generate random text, I will document the XML rule description here so users may define their own rules to practice particular situations (e.g. generating random call signs).
+Although KochMorse is primarily a program to learn the Morse code using the Koch method, it also features several "tutors" to practice the learned code. At the beginning, KochMorse simply contained a list of several hundred *QSOs* that where sampled randomly. This provided some basic means to practice reading *real* QSOs. This method, however, had a serious shortcoming: These QSOs had always the same form and lacked common CW abbreviations used on air. To overcome these issues I decided to implement a relatively powerful rule-based text generation, that allowed me to randomly generate QSOs. Being a powerful tool to generate random text, I will document the XML rule description here, so users may define their own rules to practice particular situations (e.g. generating random call signs).
 
 
 ## Basic file layout
@@ -30,14 +30,16 @@ As text generation rules are getting quite complex quickly, it is possible to st
 </rules>
 ```
 
-This example loads all rules defined in the `dxcc.xml` file within the same directory.
+This example loads all rules defined in the `dxcc.xml` file within the same directory. 
+
+In fact, KochMorse comes with a library of rules that are used to generate QSOs. You can load these rules by loading the corresponding rule file like `<load file=":/qso/dxcc-dl.xml"/>` will load rules to sample call-sign prefixes (rule `call-prefix-dl`), typical names (rule `name-dl`) and the largest German cities (rule `city-dl`). Have a look at the files under `/qso/` in the source code directory.
 
 
 ## Basic text
 
-The simplest element is the basic text element `<t>` it just contains some text to send. 
+The simplest element is the text element `<t>` it just contains some text to send. 
 
-The `<t>` element may contain tags [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), [`<apply>`](#rule-definition), [`<bt>`](#prosigns), [`<bk>`](#prosigns), [`<ar>`](#prosigns), [`<sk>`](#prosigns), [`<if>`](#conditional-rule), [`<one-of>`](#list-of-texts), [`<opt>`](#optional-text), [`<p>`](#pause), [`<stop>`](#stop), [`<ref>`](#variable-definition).
+Additionally `<t>` element may contain tags [`<any-letter>`](#random-letters), [`<any-number>`](#random-numbers), [`<apply>`](#rule-definition), [`<bt>`](#prosigns), [`<bk>`](#prosigns), [`<ar>`](#prosigns), [`<sk>`](#prosigns), [`<if>`](#conditional-rule), [`<one-of>`](#list-of-texts), [`<opt>`](#optional-text), [`<p>`](#pause), [`<stop>`](#stop), [`<ref>`](#variable-definition).
 
 ### Example
 The rules
@@ -48,7 +50,7 @@ The rules
  <t>ABC</t>
 </rules>
 ```
-will just generate the text `ABC` and nothing else. It is also possible to apply some rules within a text element (see below). For example, the rules
+will just generate the text `ABC` and nothing else. It is also possible to apply some inline rules within a text element (see below). For example, the rules
 ```xml
 <?xml version="1.0" ?>
 
@@ -61,7 +63,7 @@ will generate `ABC` with an optional `D` appended with 50% chance.
 
 ## Random letters
 
-The `<any-letter>` tag allows to generate a single random letter a-z. If you want to randomly select  a letter from a list of letters, consider using the [`<one-of>`](#list-of-texts) tag.
+The `<any-letter>` tag allows to generate a single random letter a-z. If you want to randomly select a letter from a list of letters, consider using the [`<one-of>`](#list-of-texts) tag.
 
 ### Example
 The rules
@@ -98,7 +100,7 @@ The `<bt/>`, `<br/>`, `<ar/>` and `<sk/>` tags can be used to generate the assoc
 
 ## Pause
 
-The `<pause/>` tag inserts a 5-dit pause (equivalent to a single-space text`<t> </t>`). The `<stop/>` tag is similar but also causes a line-break in the output.
+The `<p/>` tag inserts a 5-dit pause (equivalent to a single-space text`<t> </t>`). The `<stop/>` tag is similar but also causes a line-break in the output.
 
 
 ## Optional text
