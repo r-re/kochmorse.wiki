@@ -1,4 +1,4 @@
-KochMorse is a [Qt5](http://qt-project.org/) application using [portaudio](http://www.portaudio.com/) as its audio backend. Hence it is pretty platform independent. It runs under Linux, MacOS X and Windows. Below you will find detailed instructions how to install Koch Morse under the respective OS.
+KochMorse is a [Qt5](http://qt-project.org/) application. Hence it is pretty platform independent. It runs under Linux, MacOS X and Windows. Below you will find detailed instructions how to install Koch Morse under the respective OS.
 
 # Linux
 
@@ -59,9 +59,9 @@ Then, install KochMorse by executing
 
 The following procedure describes how to build Kochmorse from its sources under Ubuntu. Some of the package names will be different on other Linux distributions. First, get the sources of the latest [release](https://github.com/hmatuschek/kochmorse/releases), named "Source code (tar.gz)". 
 
-Kochmorse depends on the Qt5 library for the graphical user interface, portaudio for the sound output and cmake for the build process. You will need to install these libraries and tools including their development packages. Under Ubunut, this can be done my calling
+Kochmorse depends on the Qt5 library for the graphical user interface and cmake for the build process. You will need to install these libraries and tools including their development packages. Under Ubunut, this can be done my calling
 
-    sudo apt-get install build-essential cmake qtbase5-dev portaudio19-dev 
+    sudo apt-get install build-essential cmake qtbase5-dev 
 
 Now, you are ready to build Kochmorse. First unpack the downloaded archive with
 
