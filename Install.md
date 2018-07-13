@@ -38,16 +38,22 @@ to add the repository. Finally, install KochMorse by calling
 
 ## OpenSuSE
 
-Under openSuSE 13.1, execute the following line on a command line
+Under openSuSE Leap 15.0, execute the following line on a command line
 
     zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_13.1/ \
+      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_Leap_15.0/ \
       kochmorse
 
-and under openSuSE 13.2, execute 
+under openSuSE Leap 42.3, execute 
 
     zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_13.2/ \
+      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_Leap_42.3/ \
+      kochmorse
+
+and under openSuSE Tumbleweed, execute 
+
+    zypper addrepo --check --name "Koch Morse"  \
+      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_Tumbleweed/ \
       kochmorse
 
 Then, install KochMorse by executing
@@ -61,7 +67,7 @@ The following procedure describes how to build Kochmorse from its sources under 
 
 Kochmorse depends on the Qt5 library for the graphical user interface and cmake for the build process. You will need to install these libraries and tools including their development packages. Under Ubunut, this can be done my calling
 
-    sudo apt-get install build-essential cmake qtbase5-dev 
+    sudo apt-get install build-essential cmake qtbase5-dev qtmultimedia5-dev 
 
 Now, you are ready to build Kochmorse. First unpack the downloaded archive with
 
