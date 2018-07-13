@@ -25,7 +25,7 @@ you start to actually learn the symbol patterns.
 
 The image below shows the settings dialog for the Koch tutor.
 
-IMAGE HERE
+![Koch tutor settings](https://github.com/hmatuschek/kochmorse/raw/master/doc/kochsettings.png)
 
 Beside the obvious lesson settings, there are several additional options that
 will alter the behavior of the tutor. With increasing lesson numbers the number
@@ -57,7 +57,7 @@ more intensively you can use the *random tutor*. This tutor is similar to the
 Koch tutor but allows you to select specific symbols to practice. This tutor 
 actually helped me to overcome typical mistakes I made.
 
-IMAGE HERE
+![Random tutor settings](https://github.com/hmatuschek/kochmorse/raw/master/doc/randomsettings.png)
 
 The settings of the random tutor allows you to select the symbols to practice
 from a list of characters, numbers, punctuation symbols and prosigns. 
@@ -98,7 +98,7 @@ Once you master reading you may practice transmitting. You may as well start
 practicing transmitting before learning to read. The *transmit* tutor allows
 you to practice transmitting. 
 
-IMAGE HERE
+![Device settings](https://github.com/hmatuschek/kochmorse/raw/master/doc/devicesettings.png)
 
 Connect your training generator to the microphone input of your computer and 
 adjust the *input device* and *detector threshold* in the *Devices* settings 
@@ -112,6 +112,7 @@ settings tab.
 The *chat tutor* is a combination of the *transmit* and *QSO* tutor. This
 tutor tries (still kind of beta) to simulate a *real* QSO. That is, call CQ
 with your training generator and KochMorse will answer. 
+
 
 # Generated Text Tutor
 
