@@ -58,7 +58,7 @@ will just generate the text `ABC` and nothing else. It is also possible to apply
  <t>ABC<opt p="0.5">D</t></t>
 </rules>
 ```
-will generate `ABC` with an optional `D` appended with 50% chance.
+will generate `ABC` or `ABCD` with 50% chance each.
 
 
 ## Random letters
