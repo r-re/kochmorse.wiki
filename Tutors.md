@@ -10,7 +10,7 @@ desired target speed (I recommend a speed of 18-20 WPM with 15 WPM effective
 speed). This allows you to learn the sound of the symbols at a high speed
 while leaving sufficient time to write the symbols down (a lower effective
 speed just increases pause lengths between symbols but not the speed of the
-symbols).  
+symbols and therefore their sound).  
 
 Each lesson sends five lines of 5 groups of 5 random symbols each (can be 
 configured). The Koch tutor provides 43 lessons starting with lesson 2 which 
@@ -67,7 +67,7 @@ and specify the number of lines per lesson. If the *show summary* option is
 enabled, a brief summary is shown at the end of the lesson.
 
 
-# Word Tutor
+# Generated Text Tutor
 
 Once you learned the code you may notice that reading QSO on air is still
 difficult even if carried out in a relatively slow speed. This is due to the
@@ -76,20 +76,33 @@ complete words. You may already be familiar with a frequently used word: "CQ".
 When you hear it on the air, you do not read "C" and "Q" and then recognize it
 means "CQ" but rather recognize the complete pattern of the word. Typical CW 
 QSOs follow a relatively strict pattern consisting of a small set of frequently
-used words. To learn these words I added the *word tutor*. This tutor just 
-randomly selects words from a list to frequently used words and sends it. Once
-you master the most frequent words, you will find reading QSOs on the air much
-easier.
+used words. To practice reading complete words rather than single characters I
+implemented the *Generated Text Tutor*. As its name suggests, this tutor allows 
+for generating different texts randomly specified by a [set of rules](TextGen). 
+There are several pre-defined rule sets for practicing to read QSOs, Q-codes 
+and words, and call signs. There is also the possibility to sand a text file or to 
+send a text generated from your own set of rules. 
 
 
-# QSO Tutor
+## Generated QSOs
 
-Another method to learn the most common used words, is the *QSO tutor*. This
+The best way to learn the most commonly used words, is the *Generated QSO tutor*. This
 tutor will generate a random QSO from a set of rules and send it. The
 objective of this tutor is to practice the common form and frequently used words
 in QSOs on air. You will notice that you are be able to follow QSOs without
 writing everything down quiet quickly. This is the level of profession you want to
 achieve for having fun with CW. 
+
+## Random Q-codes and Words
+
+This tutor just sends random words and Q-codes for practicing to read entire words 
+instead of single characters. The best way to use this tutor is to try to read 
+an entire word before writing it down. 
+
+## Call signs
+
+Similar to the Q-codes & words tutor above, this tutor just sends a series of 
+random call signs for practicing.
 
 
 # Transmit Tutor
@@ -110,8 +123,8 @@ settings tab.
 # Chat Tutor
 
 The *chat tutor* is a combination of the *transmit* and *QSO* tutor. This
-tutor tries (still kind of beta) to simulate a *real* QSO. That is, call CQ
-with your training generator and KochMorse will answer. 
+tutor tries to simulate a *real* QSO. That is, call CQ with your training 
+generator and KochMorse will answer. 
 
 
 # Generated Text Tutor
