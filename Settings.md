@@ -11,7 +11,15 @@ The _Morse Code_ page shows all settings that influence the generation of the mo
 The _Effects_ settings allow to enable and configure three different effects that together will simulate typical conditions on HF bands. That is Noise, Fading and QRM.
 
 ## Noise
+The noise effect adds some noise to the generated CW audio and additionally allows for the filtering of the resulting signal. If enabled, this effect will simulate the typical CW audio from a receiver/transceiver. Where the bandpass filter simulates the effect of the CW filter of the transceiver. The _signal-to-noise ratio_ (SNR) setting specifies the CW signal strength relative to the noise floor in dB. It should be >= 10dB to get a sufficiently readable CW signal.
 
 ## Fading
+The fading effect simulates the reduction in signal strength due to QSB on HF bands. The _Rate_ setting specifies how frequent a signal will fade while the _max. Damping_ settings will specify how strong the fading effect is. This effect makes only sense together with the _Noise_ effect described above. Together, these effects will simulate typical HF conditions pretty well.
 
 ## QRM 
+This effect will simulate a crowded band. That is, it will simulate nearby QSOs in different speeds. The _Num QRM Stations_ setting specifies the number of nearby stations while the _SNR_ setting will specifiy the relative signal strengths of these QRM stations to your CW signal. 
+
+# Devices
+![Morse code settings](https://github.com/hmatuschek/kochmorse/raw/master/doc/deviceettings.png)
+
+Finally, the _Devices_ settings allows you to specify which audio device is used for the output and input of CW signals. The _Detector threshold_ value specifies the amplitude threshold for the CW decoder used by the Transmit and QSO Tutors. 
