@@ -26,3 +26,11 @@ Below, you will find a list of features of the current KochMorse release.
 
 # How to use KochMorse
 
+The KochMorse application is intended to *teach* the morse code rather than for practicing it for specific occasions. For the latter case there are other more specialized applications like [Morse Runner](https://github.com/VE3NEA/MorseRunner).
+
+## Learning CW with the Koch method
+KochMorse allows (as the name suggests) to learn reading CW using the Koch method. There are basically two ways to learn CW. One way is to memorize the Morse code-table and start with a very slow speed like <5 WPM. Once you master that speed you increase the speed slowly. This method has the advantage to learn the code very quickly (within a couple of days) but the disadvantage that you build a lookup table in your brain that maps a series of dits and dahs to a character. Once you reach a speed of about 10WPM, this lookup table method gets unfeasible. You are simply not able to reliable read and remember the pattern of individual dits and dahs for higher speeds. 
+
+To overcome this _speed limit_, one has to avoid this lookup table at all. For typical CW speeds on the band (> 15WPM) you need to associate the *rhythm* with its character in a reflex like manner. The Koch method tries to do exactly that. You will start to learn the rhythms of the characters from the beginning at full speed (e.g., between 15 and 20 WPM), way to fast to read individual dits and dahs. Although it takes much longer to learn this reflex-like association of rhythm and character compared to memorizing a lookup table, you will likely be faster in achieving the desired on-the-air speed. 
+
+ 
