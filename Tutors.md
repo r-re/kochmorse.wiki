@@ -126,6 +126,3 @@ The *chat tutor* is a combination of the *transmit* and *QSO* tutor. This
 tutor tries to simulate a *real* QSO. That is, call CQ with your training 
 generator and KochMorse will answer. 
 
-
-# Generated Text Tutor
-
