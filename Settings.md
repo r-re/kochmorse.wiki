@@ -1,0 +1,1 @@
+This page explains the general settings for the KochMorse application. The settings for each tutor are explained in a separate [Tutor] page.
