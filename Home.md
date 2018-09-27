@@ -66,5 +66,5 @@ CQ CQ CQ DE DM3MAT DM3MAT DM3MAT K
 I found that tutor very helpful in practicing not only transmitting but to learn the typical QSO structure and common abbreviations. In the end you will not only read entire words in CW you will also send them without thinking about every single character. 
 
 ## Prepare for your first QSO on the air
-
+To reduce your stress level for your first QSOs you may want to prepare a cheat-sheet: That is, just open an editor and write a typical QSO down. Leave some space for everything that may differ from QSO to QSO like call sign, RST and name of the other station but fill in your call, name, QTH, rig etc. This should easily fit on a single DIN A5 page. Laminate it and put it on your desk. In your first QSOs you will certainly be very nervous and this cheat-sheet takes the burden to remember what you want to send and how to spell it. You can just concentrate on sending clean code. After only few QSOs, you will use that cheat-sheet less and less. You have now memorized the typical QSO structure and typical abbreviations. That is all you need. You have done it. You became a CW operator. Have fun!
 

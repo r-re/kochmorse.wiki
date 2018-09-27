@@ -1,4 +1,4 @@
-KochMorse is a [Qt5](http://qt-project.org/) application. Hence it is pretty platform independent. It runs under Linux, MacOS X and Windows. Below you will find detailed instructions how to install Koch Morse under the respective OS.
+KochMorse is a [Qt5](http://qt-project.org/) application. Hence it is pretty platform independent. It runs under [Linux](https://github.com/hmatuschek/kochmorse/wiki/Install#linux), [MacOS X](https://github.com/hmatuschek/kochmorse/wiki/Install#macos-x) and [Windows](https://github.com/hmatuschek/kochmorse/wiki/Install#windows). Below you will find detailed instructions how to install Koch Morse under the respective OS.
 
 # Linux
 
