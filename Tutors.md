@@ -120,7 +120,7 @@ your transmission speed. It should be around the speed set in the *Morse Code*
 settings tab.
 
 
-# Chat Tutor
+# QSO Chat Tutor
 
 The *chat tutor* is a combination of the *transmit* and *QSO* tutor. This
 tutor tries to simulate a *real* QSO. That is, call CQ with your training 

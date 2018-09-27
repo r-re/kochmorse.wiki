@@ -37,7 +37,7 @@ The Koch method works the following way: When you start, you will hear five line
 
 Frequently, I get feature requests to implement a keyboard input of the heard characters and an automatic comparison of the characters send and keyboard input. I haven't implemented it (yet) for two reasons: First, I consider CW an *analog* art. That is, you should be able to have a CW QSO without a computer. Second, you will need a brief pause between sessions. Although somewhat cumbersome, the comparison of your notes with the text send gives you that pause. Moreover, once you are able to read CW with pen and paper, you are also able to hack the characters into a keyboard. 
 
-With each new lesson a new letter and later number or prosign is added. In the beginning you will proceed very fast. It is likely that you will reach lesson 5 within a couple of hours. This does not mean that you have learned the first five characters already. All you have learned is to **distinguish** these five characters. With an increasing number of characters it gets increasingly difficult to distinguish them. Around lesson 10, you will notice a considerable slowdown in your progress. At this point you start to actually learn the character rhythms. But do not be afraid of that plateau, you will keep that now slower learning rate. I actually got a little bit faster towards the end again. 
+With each new lesson a new letter and later number or prosign is added. In the beginning you will proceed very fast. It is likely that you will reach lesson 5 within a couple of hours. This does not mean that you have learned the first five characters already. All you have learned is to **distinguish** these five characters. With an increasing number of characters it gets increasingly difficult to distinguish them. Around lesson 10, you will notice a considerable slowdown in your progress. At this point you start to actually learn the character rhythms. But do not be afraid of that plateau, you will keep that now slower learning rate. I actually got a wee faster towards the end again. 
 
 Please note that the suggested 90% threshold to proceed to the next lesson is not a universal constant. It is a rather arbitrary trade-of between proficiency and frustration. If you are patient, you may increase it to 95%. This implies that you will need more time to complete a lesson, your accuracy however will be improved. 
 
@@ -46,15 +46,25 @@ Around lesson 20 you may notice that you start to regularly confuse certain char
 With increasing lesson numbers, you will notice that new characters are getting send less and less frequently. To increase the frequency of new characters you may use the *prefer last chars* option in the Koch tutor settings. You may also enable the *repeat last char* option. This will send the newest character five times before the session starts to get the rhythm of the new character. With these tools and some daily practicing of not more than an hour you should be able to learn CW at on-the-air speeds within 1 to 3 months (you mileage may vary).
 
 ## How to continue
-During learning the code I found it very demotivating to listen to CW on the air. Not knowing the complete alphabet, I lost my concentration whenever an unknown was send. Consequently, I was not able to follow any QSO. Once I knew the complete alphabet, I was able to follow some QSOs but I found it very exhausting to write everything down. For having a relaxed QSO you will need to achieve a level of proficiency that allows you to follow typical QSOs without noting everything down. 
+Still learning the code, I found it very demotivating to listen to CW on the air. Not knowing the complete alphabet, I lost my concentration whenever an unknown character was send. Consequently, I was not able to follow any QSO, not even partially. Once I knew the complete alphabet, I was able to follow some QSOs but I found it very exhausting to write everything down. For having a relaxed QSO you will need to achieve a level of proficiency that allows you to follow typical QSOs without noting everything down. Ask any experience CW operator: They do not read individual characters but rather complete words. 
 
-Typical QSOs follow a very specific scheme. Knowing that scheme by heart makes large parts of the QSO very predictable. Moreover, it consists mainly of very few common abbreviations. Hence, the next step is to learn reading these common abbreviations without writing them down. In the end you will only note Calls, RSTs, QTH and Names in a typical QSO, while just reading along for the rest. Achieving that level of proficiency turns CW into fun. 
+Once you learned the code, achieving this level is easier that you might think: Typical QSOs follow a very specific scheme. Knowing that scheme by heart makes large parts of the QSO very predictable. Moreover, it consists mainly of very few common abbreviations. Hence, the next step is to learn reading these common abbreviations without writing them down. In the end you will only note Calls, RSTs, QTH and Names in a typical QSO, while just reading along for the rest. Achieving that level of proficiency turns CW into fun. 
 
-The KochMorse application provides several [tutors](https://github.com/hmatuschek/kochmorse/wiki/Tutors) that can be used to practice reading common QSOs. Starting with version 3.3.0, KochMorse features a text generation mechanism that allows to generate [random QSOs](https://github.com/hmatuschek/kochmorse/wiki/Tutors#generated-qsos). These QSOs follow the common scheme and vary slightly in the abbreviations being used. I personally found that particular tutor very helpful. 
+The KochMorse application provides several [tutors](https://github.com/hmatuschek/kochmorse/wiki/Tutors) that can be used to practice reading common QSOs and frequently used abbreviations. Starting with version 3.3.0, KochMorse features a text generation mechanism that allows to generate [random QSOs](https://github.com/hmatuschek/kochmorse/wiki/Tutors#generated-qsos) based on a set of rules. These QSOs follow the common scheme and vary slightly in the abbreviations being used. I personally found that particular tutor very helpful. In the end you will note that you do not need to understand every character send to follow a QSO. 
+
+And most important: Do not over-practice your skills. **The objective is to get on the air!**
 
 ## Learn to transmit
-TODO
+You can also use KochMorse to practice sending CW. There are two *Tutors* you may use. The *transmit* tutor just listens on the [selected](https://github.com/hmatuschek/kochmorse/wiki/Settings#devices) audio input and tries to decode whatever you send. Note: You may need to adjust the *detector threshold* depending on your input level. The decoder is relatively strict concerning your timing. With this you can be sure that if the decoder can read your code any operator will certainly too. Just pick some newspaper article or any text and try to send it. Please not that your [Morse code settings](https://github.com/hmatuschek/kochmorse/wiki/Settings#morse-code) also apply for the decoder. You may need to reduce the speed. 
+
+Once you are able to transmit relatively reliable you may try the [QSO Chat Tutor](https://github.com/hmatuschek/kochmorse/wiki/Tutors#qso-chat-tutor). This tutor is a combination of the *transmit tutor* and the *randomly generated QSO* tutor. It tries to read the text you have send and will answer. It interprets any single "k" character as an request to reply as in
+
+```
+CQ CQ CQ DE DM3MAT DM3MAT DM3MAT K
+```
+
+I found that tutor very helpful in practicing not only transmitting but to learn the typical QSO structure and common abbreviations. In the end you will not only read entire words in CW you will also send them without thinking about every single character. 
 
 ## Prepare for your first QSO on the air
-TODO
+
 
