@@ -102,3 +102,12 @@ Download the DMG file from latest [release](https://github.com/hmatuschek/kochmo
 # Windows
 
 Download the *kochmorse-x.x.x-setup.exe* file from latest [release](https://github.com/hmatuschek/kochmorse/releases). Execute it to install KochMorse.
+
+# Trouble shooting 
+
+## Problem -- no sound and debug message "Warning: Audio format is not supported by device"
+
+This problem may be related to missing qt multimedia plugins. Under Ubuntu this can be fixed via
+    
+    sudo apt-get install libqt5multimedia5-plugins
+
